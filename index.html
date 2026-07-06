@@ -1,0 +1,371 @@
+<html>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>PROJECT</title>
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/all.css" />
+
+  <!-- google fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Clicker+Script&display=swap" rel="stylesheet">
+
+  <!-- tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+
+<body>
+  <!-- header section -->
+  <section class="header-section">
+    <div class="header py-5 px-10 fixed top-0 left-0 w-full shadow-lg flex justify-between z-50 bg-white gap-4 ">
+      <div class="flex items-center gap-3">
+        <h2 class="text-3xl font-bold text-yellow-300">Next Adventure</h2>
+        <p class=" text-xs font-medium px-2.5 py-1 bg-yellow-100 rounded-full">Vacation Travel Group</p>
+      </div>
+      <ul class="header_ul hidden lg:flex justify-between items-center gap-8 font-bold text-sm">
+        <li><a href="#" class="hover:text-yellow-300">Home</a></li>
+        <li><a href="#" class="hover:text-yellow-300">Services</a></li>
+        <li><a href="#" class="hover:text-yellow-300">Our Work</a></li>
+        <li><a href="#" class="hover:text-yellow-300">Our Team</a></li>
+        <li><a href="#" class="hover:text-yellow-300">Contact Us</a></li>
+      </ul>
+      <button class="bg-yellow-100 font-bold px-5 py-2.5 rounded-lg hover:shadow-lg ">Get a Consultation</button>
+    </div><!-- ///////header end////////// -->
+  </section>
+
+  <!-- ///////////////////////////////////////////////////////////////////////////////////// -->
+
+  <section class="hero-section">
+    <div class="hero pt-28 p-10 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+      <div class="info space-y-12 ">
+        <h2 class="text-4xl font-bold capitalize">We’re refueling for your <span class="text-yellow-300"> next adventure
+          </span>for Your Vacation</h2>
+        <p class="max-w-xl">Vacation Travel Group is a team of experienced travel professionals who share a passion for
+          designing custom
+          travel experiences that exceed all expectations. Communication and attention to detail are key elements in all
+          we
+          do.</p>
+        <ul class="flex flex-wrap gap-10">
+          <li><i class="fa-solid fa-circle-check text-green-500"></i></i> 10+ Years Experience</li>
+          <li><i class="fa-solid fa-circle-check text-green-500"></i> +500 Clients</li>
+          <li><i class="fa-solid fa-circle-check text-green-500"></i> Professional Team</li>
+        </ul>
+        <div class="buttons flex flex-wrap gap-10 ">
+          <button class="bg-yellow-100 font-bold px-5 py-2.5 rounded-lg hover:shadow-lg">What we offer</button>
+          <button
+            class="font-bold px-5 py-2.5 border border-black rounded-lg hover:text-yellow-300 hover:border-yellow-300 transition-all duration-400"><i
+              class="fa-solid fa-play"></i> Watch the video</button>
+        </div><!-- ///buttons end/// -->
+      </div> <!-- info end -->
+
+      <div class="right-side shadow-xl">
+        <div
+          class="right-side-inner relative bg-gradient-to-br from-yellow-100 via-yellow-300 to-orange-300 w-full h-72 rounded-3xl flex items-center justify-center">
+          <div class="circle absolute bottom-5 left-5 bg-white opacity-50 w-32 h-32 rounded-full"></div>
+          <div class="circle absolute top-5 right-5 bg-white opacity-50 w-24 h-24 rounded-full"></div>
+          <i class="fa-solid fa-chart-line text-8xl"></i>
+
+          <div
+            class="Clients-info rounded-xl w-36 h-16 bg-yellow-100 flex items-center justify-evenly z-10 absolute -bottom-5 -left-10 shadow-lg ">
+            <div class=" bg-green-100 h-8 w-8 flex items-center justify-center rounded-full">
+              <i class="text-green-500 fa-solid fa-users"></i>
+            </div>
+            <div>
+              <p class="text-sm">Happy Clients</p>
+              <h2 class="font-bold text-xl">+500</h2>
+            </div>
+          </div> <!-- Clients-info end -->
+        </div><!-- right-side-inner -->
+      </div><!-- right-side -->
+    </div><!-- hero end -->
+  </section><!-- hero section end -->
+
+  <!-- //////////////////////////////////////////////////////////////////////////////////////////////// -->
+  <section class="pricing bg-gray-100 py-16">
+    <div class=" flex flex-col items-center gap-3">
+      <h2 class="text-3xl font-bold">Pricing table</h2>
+      <p> 24/7 Assistance: Expert support available anytime</p>
+      <div class="line w-20 h-1 bg-black"></div>
+    </div>
+    <div
+      class="pricing_items grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 w-full justify-center py-14 lg:px-24 gap-8">
+      <div
+        class="group mx-auto p-5 pl-10 h-auto max-w-[460px] space-y-5 border bordre-3 border-gray-400 rounded-2xl hover:border-red-500 hover:shadow-2xl transition-all duration-300">
+        <i
+          class=" fa-solid fa-plane-up  w-16 h-16 text-2xl bg-red-100 text-red-500 flex justify-center items-center rounded-lg group-hover:bg-red-500 group-hover:text-white"></i>
+        <h2 class="text-xl font-bold">Budget Explorer</h2>
+        <p>We manage your vacation with high professionalism.</p>
+        <ul class="space-y-3">
+          <li><i class="fas fa-check text-green-500"></i> 3-Star Hotel Accommodation </li>
+          <li><i class="fas fa-check text-green-500"></i> Standard Flight Tickets </li>
+          <li><i class="fas fa-check text-green-500"></i> Daily Breakfast Included</li>
+        </ul>
+      </div>
+
+      <div
+        class="group mx-auto my-auto p-5 pl-10 h-auto max-w-[460px] space-y-5 border bordre-3 border-gray-400 rounded-2xl hover:border-yellow-300 hover:shadow-2xl transition-all duration-300">
+        <i
+          class="fa-solid fa-money-bill w-16 h-16 text-2xl bg-yellow-100 text-yellow-300 flex justify-center items-center rounded-lg group-hover:bg-yellow-300 group-hover:text-white"></i>
+        <h2 class="text-xl font-bold">Budget Explorer</h2>
+        <p>We manage your vacation with high professionalism.</p>
+        <ul class="space-y-3">
+          <li><i class="fas fa-check text-green-500"></i> 4-Star Hotel Accommodation</li>
+          <li><i class="fas fa-check text-green-500"></i> Flexible Flight Booking</li>
+          <li><i class="fas fa-check text-green-500"></i> Private Guided Tours</li>
+        </ul>
+      </div>
+
+      <div
+        class="group mx-auto p-5 pl-10 h-auto max-w-[460px] space-y-5 border bordre-3 border-gray-400 rounded-2xl hover:border-green-500 hover:shadow-2xl transition-all duration-300">
+        <i
+          class="fa-solid fa-hotel  w-16 h-16 text-2xl bg-green-200 text-green-500 flex justify-center items-center rounded-lg group-hover:bg-green-500 group-hover:text-white"></i>
+        <h2 class="text-xl font-bold">Budget Explorer</h2>
+        <p>We manage your vacation with high professionalism.</p>
+        <ul class="space-y-3">
+          <li><i class="fas fa-check text-green-500"></i> 5-Star Luxury Resort</li>
+          <li><i class="fas fa-check text-green-500"></i> Business Class Flights</li>
+          <li><i class="fas fa-check text-green-500"></i> Private Chauffeur Service</li>
+        </ul>
+      </div>
+
+    </div><!-- //////pricing end//////// -->
+  </section>
+
+  <!-- ///////////////////////////////////////////////////////////////////////////////////// -->
+  <section class="numbers">
+    <div
+      class="relative w-full h-60 bg-gradient-to-br from-yellow-100 via-yellow-500 to-red-500 grid grid-cols-2 lg:grid-cols-4 items-center justify-around overflow-hidden">
+      <div class="circle absolute -top-10 -left-5 bg-white opacity-30 w-32 h-32 rounded-full"></div>
+      <div class="circle absolute -bottom-10 -right-5 bg-white opacity-30 w-44 h-44 rounded-full"></div>
+      <div class="text-center">
+        <h2 class="text-4xl font-bold">+500</h2>
+        <p class="text-xl">Clients Worldwide</p>
+      </div>
+
+      <div class="text-center">
+        <h2 class="text-4xl font-bold">+1000</h2>
+        <p class="text-xl">Trips Completed</p>
+      </div>
+
+      <div class="text-center">
+        <h2 class="text-4xl font-bold">+50</h2>
+        <p class="text-xl">Marketing Experts</p>
+      </div>
+
+      <div class="text-center">
+        <h2 class="text-4xl font-bold">+10</h2>
+        <p class="text-xl">Years of Experience</p>
+      </div>
+
+    </div>
+  </section>
+  <!-- //////////////////////////////////////////////////////////////////////////////// -->
+
+  <section class="Team-section  bg-gray-100 py-16">
+    <div class=" intro flex flex-col items-center">
+      <h2 class="text-3xl font-bold">Our Creative Team</h2>
+      <p>Guided Journeys: Tours led by professional experts.</p>
+    </div> <!-- intro end  -->
+
+    <div class="Team_items grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 w-full justify-items-center p-10 gap-10">
+
+      <div
+        class="item group relative min-h-[350px] h-auto w-full max-w-[450px] space-y-2 text-center rounded-3xl shadow-md hover:shadow-2xl overflow-hidden mx-auto">
+
+        <div class="overlay">
+          <i
+            class="fa-solid fa-circle-user flex justify-center items-center text-white text-8xl h-1/2 w-full bg-gradient-to-br from-green-300 to-blue-500"></i>
+
+          <div
+            class="Team-overlay w-full h-1/2 top-0 bg-blue-500/70 absolute z-10 opacity-0 group-hover:opacity-100 flex items-center justify-center gap-4 transition-all duration-700 ">
+            <a href="#"
+              class="text-md bg-white w-10 h-10 rounded-full flex items-center justify-center hover:bg-blue-100"> <i
+                class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"
+              class="text-md bg-white w-10 h-10 rounded-full flex items-center justify-center hover:bg-blue-100"> <i
+                class="fa-brands fa-instagram"></i></a>
+            <a href="#"
+              class="text-md bg-white w-10 h-10 rounded-full flex items-center justify-center hover:bg-blue-100"> <i
+                class="fa-brands fa-linkedin "></i></a>
+          </div><!-- //////// Team-overlay end /////////-->
+        </div><!-- overlay end -->
+
+        <div class="p-5 space-y-3">
+          <h2 class="text-xl font-bold">Ahmed Mohamed</h2>
+          <span class="block text-md text-green-600">Travel Operations Manager</span>
+          <p class="text-sm">10 years of experience in designing custom international trips</p>
+        </div>
+      </div> <!-- item end -->
+
+      <div
+        class="item group relative min-h-[350px] h-auto w-full max-w-[450px] space-y-2 text-center rounded-3xl shadow-md hover:shadow-2xl overflow-hidden mx-auto">
+
+        <div class="overlay">
+          <i
+            class="fa-solid fa-circle-user flex justify-center items-center text-white text-8xl h-1/2 w-full bg-gradient-to-br from-yellow-200 to-orange-500"></i>
+          <div
+            class="Team-overlay w-full h-1/2 top-0 bg-yellow-500/70 absolute z-10 opacity-0 group-hover:opacity-100 flex items-center justify-center gap-4 transition-all duration-700 ">
+            <a href="#"
+              class="text-md bg-white w-10 h-10 rounded-full flex items-center justify-center hover:bg-yellow-100"> <i
+                class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"
+              class="text-md bg-white w-10 h-10 rounded-full flex items-center justify-center hover:bg-yellow-100"> <i
+                class="fa-brands fa-instagram"></i></a>
+            <a href="#"
+              class="text-md bg-white w-10 h-10 rounded-full flex items-center justify-center hover:bg-yellow-100"> <i
+                class="fa-brands fa-linkedin "></i></a>
+          </div><!-- //////// Team-overlay end /////////-->
+        </div><!-- overlay end -->
+
+        <div class="p-5 space-y-3">
+          <h2 class="text-xl font-bold">Sara Ahmed</h2>
+          <span class="block text-md text-yellow-500">Tour Guide Specialist</span>
+          <p class="text-sm">Specialized in historical tours and local hidden gems</p>
+        </div>
+      </div>
+
+      <div
+        class="item group relative min-h-[350px] h-auto w-full max-w-[450px] space-y-2 text-center rounded-3xl shadow-md hover:shadow-2xl overflow-hidden  mx-auto">
+
+        <div class="overlay">
+          <i
+            class="fa-solid fa-circle-user flex justify-center items-center text-white text-8xl h-1/2 w-full bg-gradient-to-br from-pink-300 to-purple-500"></i>
+
+          <div
+            class="Team-overlay w-full h-1/2 top-0 bg-purple-500/70 absolute z-10 opacity-0 group-hover:opacity-100 flex items-center justify-center gap-4 transition-all duration-700">
+            <a href="#"
+              class="text-md bg-white w-10 h-10 rounded-full flex items-center justify-center hover:bg-purple-100"> <i
+                class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"
+              class="text-md bg-white w-10 h-10 rounded-full flex items-center justify-center hover:bg-purple-100"> <i
+                class="fa-brands fa-instagram"></i></a>
+            <a href="#"
+              class="text-md bg-white w-10 h-10 rounded-full flex items-center justify-center hover:bg-purple-100"> <i
+                class="fa-brands fa-linkedin "></i></a>
+          </div><!-- //////// Team-overlay end /////////-->
+        </div><!-- overlay end -->
+
+        <div class="p-5 space-y-3">
+          <h2 class="text-xl font-bold">Mohamed Ali</h2>
+          <span class="block text-md text-purple-500">Flight & Booking Expert</span>
+          <p class="text-sm">Expert in securing the best luxury stays and flight deals</p>
+        </div>
+      </div>
+
+      <div
+        class="item group relative min-h-[350px] h-auto w-full max-w-[450px] space-y-2 text-center rounded-3xl shadow-md hover:shadow-2xl overflow-hidden mx-auto">
+        <div class="overlay">
+          <i
+            class="fa-solid fa-circle-user flex justify-center items-center text-white text-8xl h-1/2 w-full bg-gradient-to-br from-amber-300 to-orange-500"></i>
+          <div
+            class="Team-overlay w-full h-1/2 top-0 bg-orange-500/70 absolute z-10 opacity-0 group-hover:opacity-100 flex items-center justify-center gap-4 transition-all duration-700">
+            <a href="#"
+              class="text-md bg-white w-10 h-10 rounded-full flex items-center justify-center hover:bg-blue-100"> <i
+                class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"
+              class="text-md bg-white w-10 h-10 rounded-full flex items-center justify-center hover:bg-blue-100"> <i
+                class="fa-brands fa-instagram"></i></a>
+            <a href="#"
+              class="text-md bg-white w-10 h-10 rounded-full flex items-center justify-center hover:bg-blue-100"> <i
+                class="fa-brands fa-linkedin "></i></a>
+          </div><!-- //////// Team-overlay end /////////-->
+        </div><!-- overlay end -->
+
+        <div class="p-5 space-y-3">
+          <h2 class="text-xl font-bold">Noura Khaled</h2>
+          <span class="block text-md text-yellow-500">Graphic Designer</span>
+          <p class="text-sm">Specialized in visual identity and branding design</p>
+        </div>
+      </div> <!-- item end -->
+    </div> <!-- team items end -->
+  </section>
+  <!-- /////////////////////////////////////////////////////////////////////////////////////////// -->
+
+  <section class="footer-section w-full bg-gray-900 text-white">
+
+    <div
+      class="upper w-full grid grid-cols-1 lg:grid-cols-2 justify-items-center items-start py-10 px-10 gap-20 mx-auto my-auto">
+
+      <div class="Contact flex flex-col gap-5 bg-gray-800 p-10  rounded-2xl">
+        <h2 class="text-3xl font-bold">Contact Us</h2>
+        <input class="w-[400px] h-12 px-4 rounded-2xl bg-gray-600 placeholder-white" type="text" name="username"
+          placeholder="Enter your Username">
+        <input class="w-[400px] h-12 px-4 rounded-2xl bg-gray-600  placeholder-white" type="email" name="email"
+          placeholder="Enter your Email Address">
+        <textarea class="px-4 py-5 rounded-2xl bg-gray-600  placeholder-white" name="user_message" rows="2" cols="48"
+          placeholder="Your Message..."></textarea>
+        <button class="w-[400px] h-12 bg-gray-600 bg-yellow-300 rounded-2xl hover:shadow-2xl"> Send Message </button>
+      </div> <!-- Contact end -->
+
+      <div class="Information space-y-10">
+        <h2 class=" text-3xl font-bold">Contact Information</h2>
+        <ul class="space-y-5">
+          <li class="flex items-center gap-4"><i
+              class="fa-solid fa-location-dot w-12 h-12 rounded-xl text-xl text-yellow-500 bg-yellow-100 flex items-center justify-center"></i>
+            <div>
+              <p class="text-xs">Address</p>
+              <h2>Cairo, Egypt</h2>
+            </div>
+          </li>
+
+          <li class="flex items-center gap-4"><i
+              class="fa-solid fa-phone w-12 h-12 rounded-xl text-xl text-yellow-500 bg-yellow-100 flex items-center justify-center"></i>
+            <div>
+              <p class="text-xs">Phone</p>
+              <h2>+20 123 456 7890</h2>
+            </div>
+          </li>
+
+          <li class="flex items-center gap-4"><i
+              class="fa-regular fa-envelope w-12 h-12 rounded-xl text-xl text-yellow-500 bg-yellow-100 flex items-center justify-center"></i>
+            <div>
+              <p class="text-xs">Email</p>
+              <h2>info@NextAdventure.com</h2>
+            </div>
+          </li>
+        </ul>
+
+        <div
+          class="map space-x-4 h-[100px] w-[400px] bg-gradient-to-br from-yellow-100 to-yellow-600 flex items-center justify-center rounded-2xl text-gray-800 ">
+          <i class="fa-solid fa-map text-xl"></i>
+          <span class="text-xl font-bold">Site Map</span>
+        </div> <!-- map end -->
+      </div><!-- Information end -->
+    </div> <!-- upper end -->
+    <hr>
+    <div class="lower bg-gray-900 flex flex-col md:flex-row justify-between items-center p-10 top-0 mx-auto gap-8">
+      <h2 class="text-sm">© 2026 Next Adventure. All rights reserved.</h2>
+
+      <ul class="flex items-center gap-6 justify-center">
+        <li>
+          <a href="#" class="text-xl hover:text-yellow-300 transition-colors duration-200">
+            <i class="fa-brands fa-facebook-f"></i>
+          </a>
+        </li>
+        <li>
+          <a href="#" class="text-xl hover:text-yellow-300 transition-colors duration-200">
+            <i class="fa-brands fa-twitter"></i>
+          </a>
+        </li>
+        <li>
+          <a href="#" class="text-xl hover:text-yellow-300 transition-colors duration-200">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+        </li>
+        <li>
+          <a href="#" class="text-xl hover:text-yellow-300 transition-colors duration-200">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+        </li>
+      </ul>
+    </div><!-- lower end -->
+  </section>
+
+</body>
+
+</html>
